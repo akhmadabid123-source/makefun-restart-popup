@@ -1,4 +1,4 @@
-"""Restart Required to Update: The Honest One-Line Popup entry, v2.
+"""Restart Required to Update: The Honest One-Line Popup entry, v3.
 
 Fresh angle from a 3,246-title saturation scan: tabs, snooze buttons and
 moved icons are saturated; a proctored exam appears zero times. The twist
