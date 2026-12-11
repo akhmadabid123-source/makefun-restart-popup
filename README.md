@@ -6,6 +6,10 @@
 
 Prints one brutally honest restart popup — "Restart required: you're on question 47 of 50 of your calculus final with 6 minutes left and a proctor watching your webcam, so our 9-minute update gets filed as suspicious activity." — and writes it to entry.txt in the output directory.
 
+The angle: a saturation scan of 3,246 entry titles found tabs, snooze
+buttons and moved icons everywhere, and a proctored exam nowhere. The
+restart does not just lose work here; it gets logged as cheating.
+
 ## Run it
 
 ```sh

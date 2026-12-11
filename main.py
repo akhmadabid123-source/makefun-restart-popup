@@ -1,4 +1,4 @@
-"""Restart Required to Update: The Honest One-Line Popup entry.
+"""Restart Required to Update: The Honest One-Line Popup entry, v2.
 
 Fresh angle from a 3,246-title saturation scan: tabs, snooze buttons and
 moved icons are saturated; a proctored exam appears zero times. The twist
@@ -20,15 +20,19 @@ def entry_path() -> Path:
     return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")) / "entry.txt"
 
 
-def main() -> None:
+def emit(popup: str) -> None:
     target = entry_path()
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(POPUP, encoding="utf-8")
+        target.write_text(popup, encoding="utf-8")
         target.chmod(0o644)
     except OSError:
         pass
-    print(POPUP)
+    print(popup)
+
+
+def main() -> None:
+    emit(POPUP)
 
 
 if __name__ == "__main__":
